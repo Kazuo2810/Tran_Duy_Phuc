@@ -3,70 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio của Trần Duy Phúc, sinh viên 24CKDL, với bốn đồ án Học máy nâng cao.">
-  <title>Trần Duy Phúc — Bốn đồ án học máy</title>
+  <meta name="description" content="Portfolio cá nhân của Trần Duy Phúc — sinh viên 24CKDL, Học máy nâng cao.">
+  <meta name="theme-color" content="#17100d">
+  <title>Trần Duy Phúc — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <a class="skip" href="#noi-dung">Đến nội dung</a>
-  <header class="site-header wrap">
-    <a class="brand" href="#gioi-thieu">Trần Duy Phúc</a>
-    <nav aria-label="Điều hướng chính">
-      <a href="#gioi-thieu">Giới thiệu</a>
-      <a href="#du-an">Đồ án</a>
-      <a href="https://github.com/Kazuo2810">GitHub <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
+<body class="profile-page">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html"><span class="brand-mark">✦</span> Trần Duy Phúc</a>
+      <nav aria-label="Điều hướng chính">
+        <a class="active" href="index.html">Bản thân</a>
+        <a href="projects.html">Bốn dự án</a>
+        <a href="https://github.com/Kazuo2810" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </header>
 
-  <main id="noi-dung" class="wrap">
-    <section id="gioi-thieu" class="hero" aria-labelledby="ten">
-      <div class="intro">
-        <p class="eyebrow">Học máy nâng cao <span aria-hidden="true">·</span> 24CKDL</p>
-        <h1 id="ten">Trần Duy <em>Phúc</em></h1>
-        <p class="lead">Mình là sinh viên lớp 24CKDL. Qua bốn đồ án học máy, mình thực hành xử lý dữ liệu, huấn luyện và đánh giá mô hình, rồi đưa kết quả vào các ứng dụng web có thể dùng thử.</p>
-        <a class="primary" href="#du-an">Khám phá các đồ án <span aria-hidden="true">↓</span></a>
-      </div>
-      <figure class="hero-art">
-        <img src="assets/iris-study.webp" alt="Hoa iris bên bàn viết và sổ tay trong ánh sáng cửa vòm" width="1000" height="667" fetchpriority="high">
-      </figure>
-    </section>
+    <main>
+      <section class="profile-hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> PERSONAL PORTFOLIO · 2026</p>
+          <h1>Trần Duy<br><em>Phúc</em></h1>
+          <p class="hero-quote">“Collect memories,<br><i>not things.</i>”</p>
+          <p class="hero-description">Xin chào! Mình là Trần Duy Phúc, sinh viên lớp 24CKDL. Đây là không gian lưu giữ hành trình học tập, những điều mình khám phá và các sản phẩm được xây dựng trong học phần Học máy nâng cao.</p>
+          <a class="gold-button" href="projects.html">Khám phá 4 dự án <span>↗</span></a>
+        </div>
+        <div class="portrait-composition">
+          <div class="ornament ornament-top">✧</div>
+          <figure class="portrait portrait-main">
+            <img src="assets/iris-study.webp" alt="Không gian học tập với hoa Iris và sổ tay">
+            <figcaption>Curiosity is a beautiful journey</figcaption>
+          </figure>
+          <figure class="portrait portrait-small">
+            <img src="https://avatars.githubusercontent.com/u/235433176?v=4" alt="Ảnh đại diện GitHub của Trần Duy Phúc">
+          </figure>
+          <span class="portrait-note">@Kazuo2810</span>
+        </div>
+      </section>
 
-    <section id="du-an" class="projects" aria-labelledby="project-title">
-      <div class="section-heading">
-        <h2 id="project-title">Bốn đồ án học máy</h2>
-        <p>Phân loại · Dự báo · Gợi ý</p>
-      </div>
-      <div class="grid">
-        <article aria-labelledby="da1">
-          <span class="project-id">DA1</span>
-          <h3 id="da1">Phân loại hoa Iris</h3>
-          <p>Nhập bốn kích thước của hoa để dự đoán loài Iris và xem kết quả của các cấu hình SVM.</p>
-          <div class="links"><a href="https://iris-app-3wyk.onrender.com" aria-label="Mở ứng dụng DA1">Mở ứng dụng <span aria-hidden="true">↗</span></a><a href="https://github.com/Kazuo2810/iris-svm" aria-label="Mã nguồn DA1">Mã nguồn</a></div>
-        </article>
-        <article aria-labelledby="da2">
-          <span class="project-id">DA2</span>
-          <h3 id="da2">Phân loại dữ liệu WDBC</h3>
-          <p>Phân loại mẫu lành tính và ác tính trên dữ liệu Wisconsin, đồng thời so sánh các kernel SVM.</p>
-          <div class="links"><a href="https://healthcare-wdbc-app.onrender.com" aria-label="Mở ứng dụng DA2">Mở ứng dụng <span aria-hidden="true">↗</span></a><a href="https://github.com/Kazuo2810/DA2--breast-cancer-diagnosis-svm" aria-label="Mã nguồn DA2">Mã nguồn</a></div>
-        </article>
-        <article aria-labelledby="da3">
-          <span class="project-id">DA3</span>
-          <h3 id="da3">Dự báo chất lượng không khí</h3>
-          <p>Dự báo PM2.5 trước một giờ theo trạm quan trắc và so sánh Random Forest, Voting và Stacking.</p>
-          <div class="links"><a href="https://da3-air-quality-forecast.onrender.com" aria-label="Mở ứng dụng DA3">Mở ứng dụng <span aria-hidden="true">↗</span></a><a href="https://github.com/Kazuo2810/DA3-air-quality-forecast" aria-label="Mã nguồn DA3">Mã nguồn</a></div>
-        </article>
-        <article aria-labelledby="da4">
-          <span class="project-id">DA4</span>
-          <h3 id="da4">Gợi ý phim</h3>
-          <p>Khám phá phim tương tự và nhận gợi ý cá nhân trên dữ liệu MovieLens với Hybrid và Adjusted Cosine.</p>
-          <div class="links"><a href="https://da4-movie-recommendation.onrender.com" aria-label="Mở ứng dụng DA4">Mở ứng dụng <span aria-hidden="true">↗</span></a><a href="https://github.com/Kazuo2810/DA4-movie-recommendation" aria-label="Mã nguồn DA4">Mã nguồn</a></div>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap site-footer">
-    <span>Trần Duy Phúc · 24CKDL</span>
-    <a href="https://github.com/Kazuo2810">Kazuo2810 trên GitHub <span aria-hidden="true">↗</span></a>
-  </footer>
+      <section class="about-section">
+        <div class="section-kicker">A LITTLE ABOUT ME <span>✦</span></div>
+        <div class="about-grid">
+          <article class="about-card">
+            <span class="card-number">01 / PROFILE</span>
+            <h2>Một chút<br><em>về mình</em></h2>
+            <p>Mình yêu thích việc tìm hiểu cách dữ liệu có thể trở thành thông tin hữu ích. Qua từng đồ án, mình từng bước thực hành quy trình từ chuẩn bị dữ liệu, xây dựng mô hình đến phát triển ứng dụng để người dùng có thể trải nghiệm kết quả.</p>
+          </article>
+          <article class="about-card">
+            <span class="card-number">02 / LEARNING</span>
+            <h2>Hành trình<br><em>học tập</em></h2>
+            <ul class="detail-list">
+              <li><span>Họ và tên</span><strong>Trần Duy Phúc</strong></li>
+              <li><span>Lớp</span><strong>24CKDL</strong></li>
+              <li><span>Học phần</span><strong>Học máy nâng cao</strong></li>
+              <li><span>Trọng tâm</span><strong>Machine Learning · Web Apps</strong></li>
+            </ul>
+          </article>
+          <article class="about-card">
+            <span class="card-number">03 / TOOLKIT</span>
+            <h2>Những điều<br><em>đang thực hành</em></h2>
+            <div class="skill-tags">
+              <span>Python</span><span>Scikit-learn</span><span>FastAPI</span>
+              <span>PostgreSQL</span><span>HTML & CSS</span><span>GitHub</span><span>Render</span>
+            </div>
+            <p class="small-note">Các công cụ được sử dụng trong quá trình phát triển và triển khai những đồ án học máy.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing-note">
+        <span class="closing-flower">❀</span>
+        <p>Some days are just meant<br>for <em>memories.</em></p>
+        <a href="projects.html">Tiếp tục đến hành trình DA1 – DA4 <span>→</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 · Trần Duy Phúc</span>
+      <span>Made with curiosity & care</span>
+      <a href="https://github.com/Kazuo2810" target="_blank" rel="noopener">GitHub ↗</a>
+    </footer>
+  </div>
 </body>
 </html>
