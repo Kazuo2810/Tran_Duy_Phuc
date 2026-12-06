@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bốn dự án học máy DA1–DA4 của Trần Duy Phúc: phân loại Iris, WDBC, dự báo chất lượng không khí và gợi ý phim.">
+  <meta name="theme-color" content="#17100d">
+  <title>DA1 – DA4 — Trần Duy Phúc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="projects-page">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html"><span class="brand-mark">✦</span> Trần Duy Phúc</a>
+      <nav aria-label="Điều hướng chính">
+        <a href="index.html">Bản thân</a>
+        <a class="active" href="projects.html">Bốn dự án</a>
+        <a href="https://github.com/Kazuo2810" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="projects-intro">
+        <p class="eyebrow"><span></span> MACHINE LEARNING · PROJECT COLLECTION</p>
+        <h1>Four projects,<br><em>one learning journey.</em></h1>
+        <p>Bốn đồ án trong học phần Học máy nâng cao — từ phân loại dữ liệu, dự báo chuỗi quan trắc đến hệ thống gợi ý. Mỗi dự án có trang ứng dụng riêng và mã nguồn để tìm hiểu chi tiết.</p>
+        <div class="project-summary"><span>04</span><div><strong>Academic projects</strong><small>DA1 — DA4 · 2026</small></div></div>
+      </section>
+      <section class="project-collection" aria-label="Danh sách bốn dự án">
+        <article class="project-card">
+          <div class="project-visual"><img src="assets/iris-study.webp" alt="Hoa Iris đại diện cho dự án phân loại Iris"><span class="visual-label">01 · CLASSIFICATION</span></div>
+          <div class="project-content">
+            <div class="project-meta"><span>DA1</span><span>SUPPORT VECTOR MACHINE</span></div>
+            <h2>Hệ thống nhận diện<br><em>hoa Iris</em></h2>
+            <p>Ứng dụng phân loại hoa Iris từ bốn đặc trưng đầu vào. Dự án triển khai và so sánh năm cấu hình SVM: Linear, RBF, Polynomial, Sigmoid và RBF tối ưu bằng GridSearchCV.</p>
+            <ul class="feature-list"><li>Dự đoán một mẫu và dự đoán hàng loạt</li><li>Đánh giá mô hình, confusion matrix và trực quan hóa</li><li>Lưu lịch sử, lọc và xuất dữ liệu</li></ul>
+            <div class="tech-line">PYTHON <i>·</i> FASTAPI <i>·</i> SVM <i>·</i> POSTGRESQL</div>
+            <div class="project-actions"><a class="gold-button" href="https://iris-app-3wyk.onrender.com" target="_blank" rel="noopener">Mở ứng dụng <span>↗</span></a><a class="text-link" href="https://github.com/Kazuo2810/iris-svm" target="_blank" rel="noopener">Mã nguồn GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-health"><div class="visual-symbol">✧</div><span class="visual-label">02 · CLASSIFICATION</span></div>
+          <div class="project-content">
+            <div class="project-meta"><span>DA2</span><span>WISCONSIN BREAST CANCER</span></div>
+            <h2>Phân loại dữ liệu<br><em>WDBC bằng SVM</em></h2>
+            <p>Ứng dụng học máy sử dụng bộ dữ liệu Breast Cancer Wisconsin Diagnostic với 30 đặc trưng, so sánh bốn kernel SVM: Linear, RBF, Polynomial và Sigmoid.</p>
+            <ul class="feature-list"><li>So sánh kết quả của bốn cấu hình SVM</li><li>Quản lý hồ sơ và lịch sử dự đoán theo vai trò</li><li>Tích hợp xác thực tập trung và phân quyền</li></ul>
+            <div class="notice">Dự án phục vụ mục đích học tập và trình diễn, không thay thế chẩn đoán y tế.</div>
+            <div class="tech-line">PYTHON <i>·</i> FASTAPI <i>·</i> SVM <i>·</i> POSTGRESQL</div>
+            <div class="project-actions"><a class="gold-button" href="https://healthcare-wdbc-app.onrender.com" target="_blank" rel="noopener">Mở ứng dụng <span>↗</span></a><a class="text-link" href="https://github.com/Kazuo2810/DA2--breast-cancer-diagnosis-svm" target="_blank" rel="noopener">Mã nguồn GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-air"><div class="visual-symbol">❋</div><span class="visual-label">03 · FORECASTING</span></div>
+          <div class="project-content">
+            <div class="project-meta"><span>DA3</span><span>AIR QUALITY · TIME SERIES</span></div>
+            <h2>Dự báo chất lượng<br><em>không khí</em></h2>
+            <p>Nền tảng dự báo PM2.5 sau một giờ cho 12 trạm quan trắc thuộc bộ dữ liệu Beijing Multi-Site Air Quality, kết hợp dữ liệu quan trắc theo thời gian.</p>
+            <ul class="feature-list"><li>Random Forest, Voting Ensemble và Stacking Ensemble</li><li>Realtime Simulator và luồng dữ liệu quan trắc</li><li>Dashboard theo dõi dữ liệu và kết quả dự báo</li></ul>
+            <div class="tech-line">PYTHON <i>·</i> RANDOM FOREST <i>·</i> ENSEMBLE <i>·</i> FASTAPI</div>
+            <div class="project-actions"><a class="gold-button" href="https://da3-air-quality-forecast.onrender.com" target="_blank" rel="noopener">Mở ứng dụng <span>↗</span></a><a class="text-link" href="https://github.com/Kazuo2810/DA3-air-quality-forecast" target="_blank" rel="noopener">Mã nguồn GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-movie"><div class="visual-symbol">✦</div><span class="visual-label">04 · RECOMMENDATION</span></div>
+          <div class="project-content">
+            <div class="project-meta"><span>DA4</span><span>MOVIELENS · RECOMMENDER SYSTEM</span></div>
+            <h2>Hệ thống<br><em>gợi ý phim</em></h2>
+            <p>Hệ thống đề xuất phim trên bộ dữ liệu MovieLens latest-small, kết hợp Collaborative Filtering, Content-Based Filtering và Hybrid Recommendation.</p>
+            <ul class="feature-list"><li>Gợi ý theo người dùng, phim tương tự và phim yêu thích</li><li>Tìm kiếm, khám phá danh mục và thể loại</li><li>Lưu phim yêu thích, lịch sử và sở thích cá nhân</li></ul>
+            <div class="tech-line">PYTHON <i>·</i> COLLABORATIVE FILTERING <i>·</i> TF-IDF <i>·</i> HYBRID</div>
+            <div class="project-actions"><a class="gold-button" href="https://da4-movie-recommendation.onrender.com" target="_blank" rel="noopener">Mở ứng dụng <span>↗</span></a><a class="text-link" href="https://github.com/Kazuo2810/DA4-movie-recommendation" target="_blank" rel="noopener">Mã nguồn GitHub ↗</a></div>
+          </div>
+        </article>
+      </section>
+      <section class="project-ending"><span>✧</span><h2>Thank you for visiting.</h2><p>Mỗi dự án là một dấu mốc nhỏ trên hành trình học hỏi và xây dựng.</p><a href="index.html">← Quay về trang giới thiệu</a></section>
+    </main>
+    <footer class="site-footer"><span>© 2026 · Trần Duy Phúc</span><span>DA1 — DA4 · Machine Learning</span><a href="https://github.com/Kazuo2810" target="_blank" rel="noopener">GitHub ↗</a></footer>
+  </div>
+</body>
+</html>
