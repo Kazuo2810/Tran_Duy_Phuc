@@ -191,3 +191,13 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
   .project-content h2 { font-size: 35px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* Oikawa quote attribution */
+.hero-quote .quote-author {
+  display: block;
+  margin-top: 12px;
+  color: var(--muted);
+  font: 500 12px/1.5 system-ui, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
