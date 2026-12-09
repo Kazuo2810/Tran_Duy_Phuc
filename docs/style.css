@@ -201,3 +201,14 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
   letter-spacing: .14em;
   text-transform: uppercase;
 }
+
+/* Keep the full name together in the introduction */
+.hero-copy h1 {
+  white-space: nowrap;
+  font-size: clamp(48px, 6vw, 84px);
+}
+@media (max-width: 620px) {
+  .hero-copy h1 {
+    font-size: clamp(42px, 11vw, 64px);
+  }
+}
