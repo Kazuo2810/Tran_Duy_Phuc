@@ -9,7 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=music-1">
+  <script src="music.js" defer></script>
 </head>
 <body class="profile-page">
   <div class="page-shell">
@@ -31,6 +32,26 @@
           
           <p class="hero-description">Xin chào! Mình là Trần Duy Phúc, sinh viên lớp 24CKDL. Đây là không gian lưu giữ hành trình học tập, những điều mình khám phá và các sản phẩm được xây dựng trong học phần Học máy nâng cao.</p>
           <a class="gold-button" href="projects.html">Khám phá 4 dự án <span>↗</span></a>
+          <section class="music-player" aria-labelledby="music-title">
+            <h2 id="music-title">Nhạc nền</h2>
+            <audio id="portfolio-music" controls preload="metadata" aria-labelledby="music-title">
+              <source src="assets/portfolio-music.m4a" type="audio/mp4">
+              <a href="assets/portfolio-music.m4a">Mở tệp âm thanh</a>
+            </audio>
+            <div class="music-options" id="music-options" hidden>
+              <button type="button" data-skip="-10" aria-label="Lùi 10 giây" disabled>−10 giây</button>
+              <button type="button" data-skip="10" aria-label="Tới 10 giây" disabled>+10 giây</button>
+              <label for="music-speed">Tốc độ</label>
+              <select id="music-speed">
+                <option value="0.75">0,75×</option>
+                <option value="1" selected>1×</option>
+                <option value="1.25">1,25×</option>
+                <option value="1.5">1,5×</option>
+                <option value="2">2×</option>
+              </select>
+            </div>
+            <p class="music-status" id="music-status" role="status" hidden>Không tải được bản nhạc.</p>
+          </section>
         </div>
         <div class="portrait-composition">
           <div class="ornament ornament-top">✧</div>

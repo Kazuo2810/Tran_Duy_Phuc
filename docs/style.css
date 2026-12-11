@@ -68,6 +68,45 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 }
 .gold-button:hover { color: #20140d; transform: translateY(-2px); filter: brightness(1.08); }
 .gold-button span { font-size: 17px; }
+.music-player {
+  max-width: 390px;
+  margin-top: 27px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+.music-player h2 {
+  margin: 0 0 8px;
+  color: var(--gold-bright);
+  font: 600 15px system-ui, sans-serif;
+}
+.music-player audio { display: block; width: 100%; height: 48px; }
+.music-options, .music-status { color: var(--muted); font: 13px system-ui, sans-serif; }
+.music-options:where(:not([hidden])) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 9px;
+}
+.music-options label { margin-left: 3px; }
+.music-options button, .music-options select {
+  min-height: 36px;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--panel-soft);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.music-options button:hover:enabled { border-color: var(--gold); }
+.music-options button:disabled { opacity: .55; cursor: default; }
+.music-player :is(button, select, audio):focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 2px;
+}
 .portrait-composition { min-height: 490px; position: relative; display: grid; place-items: center; }
 .portrait-main {
   margin: 0; width: 84%; padding: 10px; border: 1px solid var(--line); background: #21160f;
