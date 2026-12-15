@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dùng thử bốn đồ án học máy của Trần Duy Phúc ngay trên portfolio, không cần tài khoản.">
+  <meta name="theme-color" content="#17100d">
+  <title>Truy cập nhanh · Trần Duy Phúc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=music-dock-1">
+  <link rel="stylesheet" href="guest.css?v=1">
+  <script src="guest.js?v=1" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span> Trần Duy Phúc</a>
+      <nav aria-label="Điều hướng chính">
+        <a href="projects.html">Bốn dự án</a>
+        <a href="guest.html" class="active" aria-current="page">Truy cập nhanh</a>
+      </nav>
+    </header>
+    <main>
+      <section class="guest-intro">
+        <p class="eyebrow"><span></span> CHẾ ĐỘ KHÁCH</p>
+        <h1>Truy cập nhanh</h1>
+        <p>Dùng thử cả bốn đồ án ngay trên portfolio. Các demo chạy trong trình duyệt, không cần tài khoản.</p>
+        <nav class="guest-links" aria-label="Chọn demo">
+          <a href="#da1">DA1 · Iris</a>
+          <a href="#da2">DA2 · WDBC</a>
+          <a href="#da3">DA3 · PM2.5</a>
+          <a href="#da4">DA4 · Gợi ý phim</a>
+        </nav>
+        <p id="guest-status" role="status">Đang tải dữ liệu demo…</p>
+        <noscript><p>Bật JavaScript để dùng demo ngay trên portfolio.</p></noscript>
+      </section>
+
+      <div class="guest-grid">
+        <section class="guest-panel" id="da1" aria-labelledby="da1-title">
+          <header><p class="project-meta">DA1 · SVM RBF</p><h2 id="da1-title">Phân loại hoa Iris</h2></header>
+          <p>Chọn mẫu hoặc nhập bốn số đo để chạy mô hình phân loại.</p>
+          <form id="iris-form">
+            <fieldset disabled>
+              <legend class="guest-visually-hidden">Số đo hoa Iris</legend>
+              <label for="iris-sample">Mẫu Iris</label>
+              <select id="iris-sample"></select>
+              <div class="guest-fields">
+                <label>Dài đài hoa (cm)<input name="sepal_length" type="number" min="0.01" max="30" step="any" required></label>
+                <label>Rộng đài hoa (cm)<input name="sepal_width" type="number" min="0.01" max="30" step="any" required></label>
+                <label>Dài cánh hoa (cm)<input name="petal_length" type="number" min="0.01" max="30" step="any" required></label>
+                <label>Rộng cánh hoa (cm)<input name="petal_width" type="number" min="0.01" max="30" step="any" required></label>
+              </div>
+              <button class="gold-button" type="submit">Phân loại</button>
+            </fieldset>
+          </form>
+          <div class="guest-result" id="iris-result" role="status"></div>
+          <a href="https://iris-app-3wyk.onrender.com/" class="guest-full">Mở ứng dụng Iris đầy đủ ↗</a>
+        </section>
+
+        <section class="guest-panel" id="da2" aria-labelledby="da2-title">
+          <header><p class="project-meta">DA2 · HEALTHCARE</p><h2 id="da2-title">Phân loại mẫu WDBC</h2></header>
+          <p>Chọn một mẫu WDBC công khai rồi đổi kernel để xem kết quả SVM đã tính trên mẫu đó.</p>
+          <form id="wdbc-form">
+            <fieldset disabled>
+              <legend class="guest-visually-hidden">Chọn mẫu và kernel WDBC</legend>
+              <div class="guest-fields">
+                <label>Mẫu WDBC<select id="wdbc-sample"></select></label>
+                <label>Kernel<select id="wdbc-model"></select></label>
+              </div>
+            </fieldset>
+          </form>
+          <div class="guest-result" id="wdbc-result" role="status"></div>
+          <details id="wdbc-features" hidden><summary>Xem 30 đặc trưng của mẫu</summary><dl class="guest-metrics"></dl></details>
+          <p class="guest-note">Dữ liệu học tập. Kết quả minh họa không dùng để chẩn đoán y tế.</p>
+          <a href="https://healthcare-wdbc-app.onrender.com/" class="guest-full">Mở ứng dụng Healthcare đầy đủ ↗</a>
+        </section>
+
+        <section class="guest-panel" id="da3" aria-labelledby="da3-title">
+          <header><p class="project-meta">DA3 · BEIJING AIR QUALITY</p><h2 id="da3-title">Dự báo PM2.5</h2></header>
+          <p>Chọn trạm, mốc dự báo và lượt quan trắc trong dữ liệu lịch sử. Đối chiếu hai mô hình với số đo thực tế.</p>
+          <form id="forecast-form">
+            <fieldset disabled>
+              <legend class="guest-visually-hidden">Chọn ca dự báo PM2.5</legend>
+              <div class="guest-fields">
+                <label>Trạm quan trắc<select id="forecast-station"></select></label>
+                <label>Tầm dự báo<select id="forecast-hours"></select></label>
+              </div>
+              <label>Lượt quan trắc (giờ Bắc Kinh)<select id="forecast-case"></select></label>
+            </fieldset>
+          </form>
+          <div class="guest-result" id="forecast-result" role="status"></div>
+          <a href="https://da3-air-quality-forecast.onrender.com/" class="guest-full">Mở dashboard DA3 đầy đủ ↗</a>
+        </section>
+
+        <section class="guest-panel" id="da4" aria-labelledby="da4-title">
+          <header><p class="project-meta">DA4 · MOVIELENS</p><h2 id="da4-title">Gợi ý phim</h2></header>
+          <p>Chọn một phim mẫu và xem năm phim do mô hình Hybrid của dự án đề xuất.</p>
+          <form id="movies-form">
+            <fieldset disabled>
+              <legend class="guest-visually-hidden">Chọn phim làm mẫu</legend>
+              <label for="movies-seed">Phim mẫu</label>
+              <select id="movies-seed"></select>
+            </fieldset>
+          </form>
+          <div class="guest-result" id="movies-result" role="status"></div>
+          <a href="https://da4-movie-recommendation.onrender.com/#catalogFilters" class="guest-full">Tìm và khám phá thêm phim trên DA4 ↗</a>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer"><span>© 2026 · Trần Duy Phúc</span><a href="projects.html">← Về trang Bốn dự án</a></footer>
+  </div>
+</body>
+</html>
